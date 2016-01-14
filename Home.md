@@ -1,2 +1,2 @@
-* Download
+* `Downloads`
 * Performance
