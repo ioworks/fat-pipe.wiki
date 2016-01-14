@@ -1,2 +1,2 @@
-* `Downloads`
+* [Downloads](Downloads)
 * Performance
